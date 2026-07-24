@@ -3,8 +3,9 @@
 
 from __future__ import division, print_function, unicode_literals
 import objc
-from GlyphsApp import *
-from GlyphsApp.plugins import *
+from GlyphsApp import Glyphs, GSShapeTypeComponent
+from GlyphsApp.plugins import ReporterPlugin
+from AppKit import NSColor
 
 class ColorToner(ReporterPlugin):
 	@objc.python_method
